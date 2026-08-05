@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.32112.339
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ckjm-analyzer", "ckjm-analyzer.csproj", "{F316920E-A403-4BF7-9DDD-6402129266EA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CkjmAnalyzer.Tests", "tests\CkjmAnalyzer.Tests\CkjmAnalyzer.Tests.csproj", "{B33E2A7C-3B0D-4C3D-8E2E-9C70A7E6BF26}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{F316920E-A403-4BF7-9DDD-6402129266EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F316920E-A403-4BF7-9DDD-6402129266EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F316920E-A403-4BF7-9DDD-6402129266EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B33E2A7C-3B0D-4C3D-8E2E-9C70A7E6BF26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B33E2A7C-3B0D-4C3D-8E2E-9C70A7E6BF26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B33E2A7C-3B0D-4C3D-8E2E-9C70A7E6BF26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B33E2A7C-3B0D-4C3D-8E2E-9C70A7E6BF26}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
